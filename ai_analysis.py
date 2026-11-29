@@ -62,3 +62,4 @@ def analyze_room(
                 time.sleep(2 ** (attempt + 1))
             else:
                 raise
+            
